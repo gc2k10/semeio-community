@@ -25,4 +25,4 @@ SEMEIO Free works without an account. After the app reports that it is ready off
 
 Report a reproducible problem or suggest an improvement through [GitHub Issues](https://github.com/gc2k10/semeio-community/issues/new/choose). Keep personal vocabulary, backup files and account information out of public reports. For private matters, email [hello@semeio.eu](mailto:hello@semeio.eu).
 
-[Public roadmap](ROADMAP.md) · [Support SEMEIO](https://www.semeio.eu/support/)
+[Public roadmap](ROADMAP.md) · [Release notes](CHANGELOG.md) · [Support SEMEIO](https://www.semeio.eu/support/)
