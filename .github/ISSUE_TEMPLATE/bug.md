@@ -15,4 +15,6 @@ labels: ''
 
 **Does it happen offline, online or both?**
 
-Please omit personal vocabulary, backups and private information.
+**Were you using a browser tab or the installed app?**
+
+For import or restore issues, mention the file format and any error text. Use made-up sample words. Keep backup files and private information out of public reports. For private matters, email hello@semeio.eu.

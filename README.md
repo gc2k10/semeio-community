@@ -19,6 +19,8 @@ SEMEIO is a vocabulary app for collecting words you want to remember and making 
 
 SEMEIO Free works without an account. After the app reports that it is ready offline, you can continue studying without an internet connection. Your library and progress stay in your browser. Use Settings to export a backup you can restore later.
 
+[Read the getting-started guide](GETTING-STARTED.md) for a first session, offline study and moving your library.
+
 ## Help shape SEMEIO
 
 Report a reproducible problem or suggest an improvement through [GitHub Issues](https://github.com/gc2k10/semeio-community/issues/new/choose). Keep personal vocabulary, backup files and account information out of public reports. For private matters, email [hello@semeio.eu](mailto:hello@semeio.eu).
