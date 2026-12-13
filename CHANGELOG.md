@@ -1,5 +1,11 @@
 # SEMEIO release notes
 
+## 13 December 2026
+
+- **Create from text** is on Today and in Library → Words for Free and Plus. It keeps the original sentence and can create a collection when you save the first card.
+- **Save and pick another** keeps the passage and selected collection for the next card.
+- The public website now lists Free and Plus, including the new card-creation flow. [Compare the plans](https://www.semeio.eu/#plans).
+
 ## SEMEIO Free 0.5
 
 The first public Free release is available in the browser. You can start a study session without an account.
