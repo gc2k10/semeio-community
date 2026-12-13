@@ -7,7 +7,7 @@
 
 From words to thoughts.
 
-SEMEIO is a vocabulary app for collecting words you want to remember and making them part of your everyday language. Study your own words or start with a free collection. Use active recall and FSRS-7 spaced repetition to review them over time.
+SEMEIO is a vocabulary app for collecting words you want to remember and making them part of your everyday language. Study your own words or start with a free collection. Use **Create from text** to turn a word from a pasted passage into a card and keep its original sentence. Use active recall and FSRS-7 spaced repetition to review them over time.
 
 [Website](https://www.semeio.eu/) · [Open the app](https://app.semeio.eu/) · [See the mobile walkthrough](https://www.semeio.eu/demo-session.html) · [Science of Learning](https://www.semeio.eu/science/)
 
@@ -20,6 +20,10 @@ SEMEIO is a vocabulary app for collecting words you want to remember and making 
 SEMEIO Free works without an account. After the app reports that it is ready offline, you can continue studying without an internet connection. Your library and progress stay in your browser. Use Settings to export a backup you can restore later.
 
 [Read the getting-started guide](GETTING-STARTED.md) for a first session, offline study and moving your library.
+
+## Free and Plus
+
+Free includes your own cards and collections, Create from text, offline study and manual backups. Plus adds full specialist courses, Difficult cards practice, library sync and cloud backups. [Compare the plans](https://www.semeio.eu/#plans).
 
 ## Help shape SEMEIO
 
