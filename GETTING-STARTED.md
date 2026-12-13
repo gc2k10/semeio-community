@@ -8,6 +8,15 @@
 
 [Watch the mobile walkthrough](https://www.semeio.eu/demo-session.html).
 
+## Create a card from text
+
+1. Open **Create from text** from **Today** or **Library → Words**.
+2. Paste a passage, select a word and choose **Review card**. SEMEIO fills in the original sentence.
+3. Check or add the definition. Under **Collection**, select an existing collection or **Create collection…** to make one when you save the card.
+4. Use **Save and pick another** to choose another word from the same passage. The collection stays selected.
+
+This works in Free and Plus.
+
 ## Study offline
 
 Open the app while online and wait for **Ready to use offline on this device**. After that, you can review words already in your library and save ratings offline in the same browser profile. To check before travelling, disconnect, reopen the app and confirm that **Study** opens. Audio availability offline depends on the voices installed on the device.
